@@ -1,4 +1,5 @@
 import type { ComponentType } from 'react';
+import aiAssistantsCaseStudy from '@/content/blog/ai-assistants-case-study';
 import reactNativeIphoneDuo from '@/content/blog/react-native-iphone-duo';
 
 /**
@@ -27,7 +28,7 @@ export type Post = {
   Body: ComponentType;
 };
 
-const posts: Post[] = [reactNativeIphoneDuo];
+const posts: Post[] = [aiAssistantsCaseStudy, reactNativeIphoneDuo];
 
 /** Newest first. */
 export function getPosts(): Post[] {

@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { Band } from '@/components/ps/band';
 import { SectionHeader } from '@/components/ps/section-header';
 import { Lattice, LatticeCell } from '@/components/ps/lattice';
@@ -74,6 +75,14 @@ export function Approach() {
           Nobody can promise a model will recommend you. What I can do is measure where you
           stand, fix what is in the way, and show you the change on the same questions every
           month.
+        </p>
+        <p className="mt-3.5 text-graphite-500">
+          See it applied to this studio&rsquo;s own name, which it shares with a global IT
+          company:{' '}
+          <Link href="/blog/ai-assistants-case-study" className="text-signal-700 underline underline-offset-4 hover:text-signal-600">
+            the 12-week case study
+          </Link>
+          .
         </p>
       </div>
 

@@ -16,6 +16,7 @@
 ## Blog
 
 - [Blog](https://www.persistentsoftware.com/blog): Field notes from client and product work.
+- [Case study: getting AI assistants to find Persistent Software](https://www.persistentsoftware.com/blog/ai-assistants-case-study): How structured data, founder profiles and recommendations took ChatGPT, Claude and Gemini to 27 of 27 correct on questions naming the domain, founder or product, measured over 12 weeks.
 - [Making a React Native app ready for iPhone Duo](https://www.persistentsoftware.com/blog/react-native-iphone-duo): One Xcode 27.1 build and five JavaScript layout fixes for the Duo's two postures and asymmetric safe areas, with code and a test checklist.
 
 ## Products
