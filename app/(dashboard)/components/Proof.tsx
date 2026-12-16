@@ -16,11 +16,11 @@ export function Proof() {
       <figure className="m-0 grid items-start gap-7 md:grid-cols-[112px_minmax(0,1fr)] md:gap-10">
         <div className="relative size-[88px] overflow-hidden rounded-control border border-rule bg-sunk md:size-[112px]">
           <Image
-            src="/chris-portrait.jpg"
+            src="/chris-sweigard.jpg"
             alt="Chris Sweigard, founder of Persistent Software"
             fill
             sizes="112px"
-            className="object-cover"
+            className="object-cover object-top"
           />
         </div>
         <div>

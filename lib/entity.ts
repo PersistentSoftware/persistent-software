@@ -65,7 +65,7 @@ export const entityGraph = {
       '@id': FOUNDER_ID,
       name: FOUNDER_NAME,
       jobTitle: 'Founder and principal engineer',
-      image: `${SITE_URL}/chris-portrait.jpg`,
+      image: `${SITE_URL}/chris-sweigard.jpg`,
       url: `${SITE_URL}/about`,
       worksFor: { '@id': ORGANIZATION_ID },
       ...(FOUNDER_PROFILES.length ? { sameAs: FOUNDER_PROFILES } : {})

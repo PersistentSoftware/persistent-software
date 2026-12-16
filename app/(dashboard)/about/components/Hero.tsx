@@ -30,7 +30,7 @@ export function Hero() {
           </div>
         </div>
         <Figure
-          src="/chris-portrait.jpg"
+          src="/chris-sweigard.jpg"
           alt="Chris Sweigard, founder of Persistent Software"
           ratio="4/5"
           caption="Chris Sweigard · Founder, Persistent Software"

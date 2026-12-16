@@ -29,7 +29,7 @@ Everything below is already in the repo or live. Nothing else may be claimed wit
 | Asset | Where it lives now | Limits |
 | --- | --- | --- |
 | Four LinkedIn recommendations from former managers | `about/components/Recommendations.tsx` | They are from managers, not clients, and three are from 2016 or earlier. Only the Teachley one (May 2024) is recent. |
-| Portrait | `public/chris-portrait.jpg`, shown only on `/about` | None. |
+| Portrait | `public/chris-sweigard.jpg`, shown only on `/about` | None. |
 | tokenlog, a live product | Home page band, own subdomain | None. Anyone can open it. |
 | White-label mobile platform | `/mobile`, six screenshots in `public/white-label/` | Screens use example data, and the page says so. |
 | BeerXchange, a React Native app | Blog post and its screenshots | The site never links to a store listing. Owner to confirm it is published. |
