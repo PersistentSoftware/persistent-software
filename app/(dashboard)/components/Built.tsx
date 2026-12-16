@@ -43,9 +43,9 @@ export function Built() {
             </span>
           </div>
           <p className="mt-3 max-w-[58ch] text-graphite-500">
-            LLM token usage across Anthropic, OpenAI, Google Gemini and GitHub Copilot on one
-            page, with the spend each provider reports and a warning before the invoice
-            arrives.
+            LLM token usage across Anthropic, OpenAI, Google Gemini, Amazon Bedrock and GitHub
+            Copilot on one page, with the spend each provider reports and a warning before the
+            invoice arrives.
           </p>
         </div>
         <div className="flex lg:justify-end">
