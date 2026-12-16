@@ -65,7 +65,7 @@ export const entityGraph = {
       '@id': FOUNDER_ID,
       name: FOUNDER_NAME,
       jobTitle: 'Founder and principal engineer',
-      image: `${SITE_URL}/chris-portrait.jpg`,
+      image: `${SITE_URL}/chris-sweigard.jpg`,
       url: `${SITE_URL}/about`,
       worksFor: { '@id': ORGANIZATION_ID },
       ...(FOUNDER_PROFILES.length ? { sameAs: FOUNDER_PROFILES } : {})
@@ -86,7 +86,7 @@ export const entityGraph = {
       applicationCategory: 'DeveloperApplication',
       operatingSystem: 'Web',
       description:
-        'A free tool by Persistent Software that shows LLM token usage across Anthropic, OpenAI, Google Gemini and GitHub Copilot in one view, with spend for the providers that report it.',
+        'A free tool by Persistent Software that shows LLM token usage across Anthropic, OpenAI, Google Gemini, Amazon Bedrock and GitHub Copilot in one view, with spend for the providers that report it.',
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       publisher: { '@id': ORGANIZATION_ID }
     }

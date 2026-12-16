@@ -106,7 +106,7 @@ File: `app/(dashboard)/page.tsx`.
   - "Twenty years of shipping. / A prototype you can click this week."
 - Replace the eyebrow "Personal · Experienced · Fast" (three adjectives) with what the practice does: "Full-stack · Mobile · Migrations · AI search".
 - Add a line of reassurance under the buttons, in the label voice: "30 minutes · you leave with a plan and a number".
-- Put a face in the hero or directly under it. A small portrait with name and role (reuse `components/ps/figure.tsx` and `/chris-portrait.jpg`) does more for a one-person practice than the terminal alone. Keep the terminal; it works as the process summary.
+- Put a face in the hero or directly under it. A small portrait with name and role (reuse `components/ps/figure.tsx` and `/chris-sweigard.jpg`) does more for a one-person practice than the terminal alone. Keep the terminal; it works as the process summary.
 
 ### 2.2 Bring proof onto the home page
 
