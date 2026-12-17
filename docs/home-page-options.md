@@ -8,7 +8,8 @@ Built on 2026-11-14 on branch `home-proof-headline-cards`: 1A, 1B, 2A and 3C.
 
 - 1B links BeerXchange to its App Store and Google Play listings and uses the owner's description.
 - 2A: the week-one promise is now uniform. `/mobile` promises a working prototype on your phone in week one, and `/about` uses the same wording.
-- 1C: the quote band ends with the owner's line, "Twenty years at Teachley · Divide · Medialets · TxVia".
+- 1A: the owner removed the portrait from the quote band on 2026-12-16; it is quote and attribution only.
+- 1C: built, then removed at the owner's request on 2026-12-16. Not to be re-added.
 - The "100%" stat is replaced on the home page, `/about` and `/mobile` with the owner's figure: BeerXchange has been in both app stores for 10+ years.
 - Not done: cutting Process to three steps. Process gained an `h2` only.
 
