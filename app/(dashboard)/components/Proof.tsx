@@ -14,15 +14,6 @@ export function Proof() {
   return (
     <Band className="border-b border-rule py-14 md:py-16">
       <figure className="m-0 grid items-start gap-7 md:grid-cols-[112px_minmax(0,1fr)] md:gap-10">
-        <div className="relative size-[88px] overflow-hidden rounded-control border border-rule bg-sunk md:size-[112px]">
-          <Image
-            src="/chris-sweigard.jpg"
-            alt="Chris Sweigard, founder of Persistent Software"
-            fill
-            sizes="112px"
-            className="object-cover object-top"
-          />
-        </div>
         <div>
           <blockquote className="m-0 max-w-[46ch] text-h3 font-semibold text-graphite-900">
             &ldquo;{rec.quote[0]}&rdquo;
@@ -44,9 +35,6 @@ export function Proof() {
           </Link>
         </div>
       </figure>
-      <p className="ps-label mt-12 border-t border-rule pt-6 leading-relaxed text-graphite-500">
-        Twenty years at Teachley · Divide · Medialets · TxVia
-      </p>
     </Band>
   );
 }
